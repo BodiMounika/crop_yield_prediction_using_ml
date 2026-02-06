@@ -24,7 +24,7 @@ The model uses **country name** (`Area`) and **year** as input features to forec
 ## Features
 
 - **Input features**:
-  - Country (`Area`) → one-hot encoded
+  - Country (`Area`) - one-hot encoded
   - Year → standardized
 - **Target**: Pesticide usage amount (`Value`)
 
